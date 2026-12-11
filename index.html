@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lucifer0x0system — Product Catalog</title>
+  <meta name="description" content="Product catalog foundation. Classical art inspired.">
+  <meta name="theme-color" content="#8b6f47">
+  <link rel="canonical" href="https://lucifer0x0system.shop/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lucifer0x0system — Product Catalog">
+  <meta property="og:description" content="Product catalog foundation. Classical art inspired.">
+  <meta property="og:url" content="https://lucifer0x0system.shop/">
+  <meta property="og:site_name" content="Lucifer0x0system">
+  <meta property="og:locale" content="ja_JP">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <img src="cupid.jpg" alt="Cupid" class="deco deco-left" width="96" height="96" loading="lazy">
+      <div class="brand-block">
+        <h1 class="brand">Lucifer0x0system</h1>
+        <p class="tagline">Classical Catalog</p>
+      </div>
+      <img src="imp.jpg" alt="Imp" class="deco deco-right" width="96" height="96" loading="lazy">
+    </div>
+
+    <nav class="site-nav" aria-label="Main navigation">
+      <div class="container nav-inner">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+        </button>
+        <ul class="nav-menu" id="nav-menu"></ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Product Catalog</h2>
+      <p>Foundation scaffold. Replace with your products.</p>
+    </section>
+
+    <div class="cloud-divider" aria-hidden="true">
+      <svg viewBox="0 0 1200 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,40 C150,80 300,0 450,40 C600,80 750,0 900,40 C1050,80 1200,0 1200,40 L1200,80 L0,80 Z" fill="#faf6ee"/>
+        <path d="M0,50 C200,10 400,70 600,30 C800,70 1000,10 1200,50 L1200,80 L0,80 Z" fill="#f4efe6" opacity="0.6"/>
+      </svg>
+    </div>
+
+    <section class="products" id="products"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Lucifer0x0system</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
